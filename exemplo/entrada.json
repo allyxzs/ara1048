@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "name": "Reservoir North",
+      "contamination": 20,
+      "drought": 35,
+      "leak": 15,
+      "algae": 40
+    },
+    {
+      "name": "Well East",
+      "contamination": 55,
+      "drought": 20,
+      "leak": 30,
+      "algae": 10
+    },
+    {
+      "name": "River Intake",
+      "contamination": 70,
+      "drought": 45,
+      "leak": 25,
+      "algae": 65
+    }
+  ]
+}
